@@ -1,0 +1,12 @@
+name: GokturkTab
+version: 1.0.0
+main: com.gokturk.tab.GokturkTabPlugin
+api-version: '1.21'
+author: Gokturk
+softdepend:
+  - LuckPerms
+commands:
+  tabreload:
+    description: TAB ayarlarini ve LP taglarini yeniler.
+    usage: /tabreload
+    
